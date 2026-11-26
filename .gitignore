@@ -1,0 +1,8 @@
+*.zip
+*.sqlite*
+*.db
+.env
+storage/
+config/app.php
+config/secrets.local.php
+runtime/
